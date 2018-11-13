@@ -1,3 +1,5 @@
+**VERALTET! Userdate wurde entfernt und durch Data ersetzt. Wird bei Zeiten aktualisiert. Weitere Informationen über das Info-Plugin verfügbar.**
+
 ## Beschreibung
 Das userdata Plugin stellt jedem Benutzer einen Speicher zur Verfügung den er oder ein Programm nach belieben befüllen kann. Ein Datensatz wird folgendermaßen adressiert:
 - Container
